@@ -14,6 +14,8 @@ function App() {
       {/* <Route path="/" element={<Footer/>} /> */}
       {/* <Route path="/" element={<Another/>} /> */}
       <Route path="/" element={<Dont/>} />
+
+      
       
     </Routes>
     </BrowserRouter>

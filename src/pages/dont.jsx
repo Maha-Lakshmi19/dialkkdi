@@ -171,8 +171,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow-md transition-all duration-300 hover:scale-110"
-                style={{ color: item.color }}
-              >
+                style={{ color: item.color }}>
                 <Icon className="text-xl" />
               </a>
             );
